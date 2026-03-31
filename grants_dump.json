@@ -1,0 +1,149 @@
+{
+  "id": 360465,
+  "revision": 0,
+  "opportunityNumber": "DE-FOA-0003581",
+  "opportunityTitle": "Request for Information (RFI) on Active Substations with Flexible Large Power Transformers",
+  "owningAgencyCode": "DOE-ARPAE",
+  "listed": "L",
+  "publisherUid": "admin.arpae",
+  "flag2006": "N",
+  "opportunityCategory": {
+    "category": "D",
+    "description": "Discretionary"
+  },
+  "synopsis": {
+    "opportunityId": 360465,
+    "version": 1,
+    "agencyCode": "DOE-ARPAE",
+    "agencyName": "Advanced Research Projects Agency Energy",
+    "agencyPhone": "2022871878",
+    "agencyAddressDesc": "Click to email contact",
+    "agencyDetails": {
+      "code": "ARPAE",
+      "seed": "DOE-ARPAE",
+      "agencyName": "Advanced Research Projects Agency Energy ",
+      "agencyCode": "DOE-ARPAE",
+      "topAgencyCode": "DOE"
+    },
+    "topAgencyDetails": {
+      "code": "DOE",
+      "seed": "DOE",
+      "agencyName": "Department of Energy",
+      "agencyCode": "DOE",
+      "topAgencyCode": "DOE"
+    },
+    "agencyContactPhone": "2022871878",
+    "agencyContactName": "Advanced Research Projects Agency Energy",
+    "agencyContactDesc": "ARPA-E CO \narpa-e-co@hq.doe.gov",
+    "agencyContactEmail": "arpa-e-co@hq.doe.gov",
+    "agencyContactEmailDesc": "Click to email contact",
+    "synopsisDesc": "This is a Request for Information (RFI) only. This RFI is not accepting applications for financial assistance. The purpose of this RFI is solely to solicit input for ARPA-E consideration to inform the possible formulation of future programs. \n\nRFI - Active Substations with Flexible Large Power Transformers\n\nThe purpose of this Request for Information (RFI) is to solicit input for a potential future ARPA-E program to support research and development (R&D) projects focused on technologies to improve the resilience, reliability, and security of the electric grid through innovations in substations. The goal of this potential R&D effort is to support the development of technologies that fast-track the manufacturing of large power transformers (LPT) and other substation components, while increasing their modularity, performance, functionality, and power density. ARPA-E is seeking information at this time regarding transformative, scalable, and rapidly deployable technologies that could:\n\n- Reduce the cost, lead time, and size of substation components;\n- Reduce the requirement for critical materials in substations and the grid;\n- Improve the power capacity of existing infrastructure;\n- Improve the stability and resilience of the grid; and\n- Enhance protection of substation assets from cybersecurity threats.\n\nARPA-E is requesting information about substation-related problems and the technological innovations that could address those problems. While significant and wide-ranging opportunities for improvement exist, ARPA-E programs seek to identify specific priority areas for technology development to make maximum impact. Therefore, this RFI solicits input from a wide range of disciplines and stakeholders such as power systems and power electronics experts, transformer manufacturers, substation developers, magnetic material scientists, energy storage experts, and other related communities to explore innovative and disruptive ideas related to active substations. ARPA-E is interested in input related to substation planning, design and commissioning, magnetic and copper material usage, and system resilience. ARPA-E is also interested in large power transformer-related challenges such as supply chains, manufacturing, and transport.\nIt is expected that respondents will inform the agency of key components or system-level areas where accelerated advancements are needed. Example component areas of interest include, but are not limited to, magnetic and dielectric materials, bushings, electric field management, magnetic flux materials, thermal designs, and winding insulation. Example system-level solutions of interest include, but are not limited to, flexible (hybrid) power transformers with modular power converters, solid-state transformers for high-voltage applications, hybrid transformers with integrated energy storage, modular transformer designs with basic transformer blocks, and mobile substations for capacity and resilience management.\n\nTo view the RFI in its entirety please visit https://arpa-e-foa.energy.gov.",
+    "responseDate": "Sep 22, 2025 12:00:00 AM EDT",
+    "responseDateDesc": "",
+    "fundingDescLinkUrl": "https://arpa-e-foa.energy.gov",
+    "fundingDescLinkDesc": "ARPA-E eXCHANGE",
+    "postingDate": "Sep 04, 2025 12:00:00 AM EDT",
+    "archiveDate": "Dec 22, 2025 12:00:00 AM EST",
+    "costSharing": false,
+    "numberOfAwards": "0",
+    "estimatedFunding": "0",
+    "estimatedFundingFormatted": "0",
+    "awardCeiling": "0",
+    "awardCeilingFormatted": "0",
+    "awardFloor": "0",
+    "awardFloorFormatted": "0",
+    "applicantEligibilityDesc": "This is a Request for Information (RFI) only. This RFI is not seeking applications for financial assistance. THIS NOTICE DOES NOT CONSTITUTE A NOTICE OF FUNDING OPPORTUNITY (NOFO). NO NOFO EXISTS AT THIS TIME.",
+    "createTimeStamp": "Sep 04, 2025 04:46:32 PM EDT",
+    "createdDate": "Sep 04, 2025 04:46:27 PM EDT",
+    "lastUpdatedDate": "Sep 04, 2025 04:46:27 PM EDT",
+    "applicantTypes": [
+      {
+        "id": "99",
+        "description": "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
+      }
+    ],
+    "fundingInstruments": [
+      {
+        "id": "CA",
+        "description": "Cooperative Agreement"
+      }
+    ],
+    "fundingActivityCategories": [
+      {
+        "id": "OZ",
+        "description": "Opportunity Zone Benefits"
+      },
+      {
+        "id": "ST",
+        "description": "Science and Technology and other Research and Development"
+      }
+    ],
+    "responseDateStr": "2025-09-22-00-00-00",
+    "postingDateStr": "2025-09-04-00-00-00",
+    "archiveDateStr": "2025-12-22-00-00-00",
+    "createTimeStampStr": "2025-09-04-16-46-32"
+  },
+  "agencyDetails": {
+    "code": "ARPAE",
+    "seed": "DOE-ARPAE",
+    "agencyName": "Advanced Research Projects Agency Energy ",
+    "agencyCode": "DOE-ARPAE",
+    "topAgencyCode": "DOE"
+  },
+  "topAgencyDetails": {
+    "code": "DOE",
+    "seed": "DOE",
+    "agencyName": "Department of Energy",
+    "agencyCode": "DOE",
+    "topAgencyCode": "DOE"
+  },
+  "synopsisAttachmentFolders": [
+    {
+      "id": 78478,
+      "opportunityId": 360465,
+      "folderType": "Full Announcement",
+      "folderName": "DE-FOA-0003581 (BASE)",
+      "zipLobSize": 173002,
+      "createdDate": "Sep 04, 2025 04:46:32 PM EDT",
+      "lastUpdatedDate": "Sep 04, 2025 04:46:32 PM EDT",
+      "synopsisAttachments": [
+        {
+          "id": 349345,
+          "opportunityId": 360465,
+          "mimeType": "application/octet-stream",
+          "fileName": "RFI_DE-FOA-0003581_Active Substations.pdf",
+          "fileDescription": "RFI_DE-FOA-0003581_Active Substations",
+          "fileLobSize": 180689,
+          "createdDate": "Sep 04, 2025 04:46:32 PM EDT",
+          "synopsisAttFolderId": 78478
+        }
+      ]
+    }
+  ],
+  "synopsisDocumentURLs": [],
+  "synAttChangeComments": [],
+  "cfdas": [
+    {
+      "id": 430960,
+      "opportunityId": 360465,
+      "cfdaNumber": "81.135",
+      "programTitle": "Advanced Research Projects Agency - Energy"
+    }
+  ],
+  "opportunityHistoryDetails": [],
+  "opportunityPkgs": [],
+  "closedOpportunityPkgs": [],
+  "originalDueDate": "Sep 22, 2025 12:00:00 AM EDT",
+  "originalDueDateDesc": "",
+  "synopsisModifiedFields": [],
+  "forecastModifiedFields": [],
+  "errorMessages": [],
+  "synPostDateInPast": true,
+  "docType": "synopsis",
+  "forecastHistCount": 0,
+  "synopsisHistCount": 0,
+  "assistCompatible": false,
+  "assistURL": "",
+  "relatedOpps": [],
+  "draftMode": "N"
+}

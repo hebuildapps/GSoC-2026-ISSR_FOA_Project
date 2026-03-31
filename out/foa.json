@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "foa_id": "DE-FOA-0003581",
+    "title": "Request for Information (RFI) on Active Substations with Flexible Large Power Transformers",
+    "agency": "Advanced Research Projects Agency Energy",
+    "opportunity_link": "https://www.grants.gov/search-results-detail/360465",
+    "program_description": "This is a Request for Information (RFI) only. This RFI is not accepting applications for financial assistance. The purpose of this RFI is solely to solicit input for ARPA-E consideration to inform the possible formulation of future programs. \n\nRFI - Active Substations with Flexible Large Power Transformers\n\nThe purpose of this Request for Information (RFI) is to solicit input for a potential future ARPA-E program to support research and development (R&D) projects focused on technologies to improve the resilience, reliability, and security of the electric grid through innovations in substations. The goal of this potential R&D effort is to support the development of technologies that fast-track the manufacturing of large power transformers (LPT) and other substation components, while increasing their modularity, performance, functionality, and power density. ARPA-E is seeking information at this time regarding transformative, scalable, and rapidly deployable technologies that could:\n\n- Reduce the cost, lead time, and size of substation components;\n- Reduce the requirement for critical materials in substations and the grid;\n- Improve the power capacity of existing infrastructure;\n- Improve the stability and resilience of the grid; and\n- Enhance protection of substation assets from cybersecurity threats.\n\nARPA-E is requesting information about substation-related problems and the technological innovations that could address those problems. While significant and wide-ranging opportunities for improvement exist, ARPA-E programs seek to identify specific priority areas for technology development to make maximum impact. Therefore, this RFI solicits input from a wide range of disciplines and stakeholders such as power systems and power electronics experts, transformer manufacturers, substation developers, magnetic material scientists, energy storage experts, and other related communities to explore innovative and disruptive ideas related to active substations. ARPA-E is interested in input related to substation planning, design and commissioning, magnetic and copper material usage, and system resilience. ARPA-E is also interested in large power transformer-related challenges such as supply chains, manufacturing, and transport.\nIt is expected that respondents will inform the agency of key components or system-level areas where accelerated advancements are needed. Example component areas of interest include, but are not limited to, magnetic and dielectric materials, bushings, electric field management, magnetic flux materials, thermal designs, and winding insulation. Example system-level solutions of interest include, but are not limited to, flexible (hybrid) power transformers with modular power converters, solid-state transformers for high-voltage applications, hybrid transformers with integrated energy storage, modular transformer designs with basic transformer blocks, and mobile substations for capacity and resilience management.\n\nTo view the RFI in its entirety please visit https://arpa-e-foa.energy.gov.",
+    "eligibility": "This is a Request for Information (RFI) only. This RFI is not seeking applications for financial assistance. THIS NOTICE DOES NOT CONSTITUTE A NOTICE OF FUNDING OPPORTUNITY (NOFO). NO NOFO EXISTS AT THIS TIME.",
+    "dates": {
+      "posted": "2025-09-04",
+      "close": "2025-09-22"
+    },
+    "award": {
+      "ceiling": 0.0,
+      "floor": 0.0,
+      "estimated_total_program_funding": 0.0
+    }
+  },
+  "semantic_tags": {
+    "research_domains": [
+      "Quantum, Nano & Grid Engineering",
+      "Grid Engineering"
+    ],
+    "methods": [
+      "Qualitative"
+    ],
+    "populations": [],
+    "sponsor_themes": []
+  },
+  "summary": "This is an automatically synthesized summary representing multi-modal NLP parsing structure."
+}
